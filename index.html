@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Притулок для Тварин - Головна</title>
+    
+    <style>
+        /* ОСНОВНІ СТИЛІ МАКЕТА */
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f9; }
+        .page-container {
+            width: 90%; max-width: 1200px; margin: 20px auto;
+            background-color: #fff; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            display: flex; flex-direction: column; min-height: 90vh;
+        }
+
+        /* 1. ШАПКА */
+        .header { background-color: #4CAF50; color: white; padding: 20px; }
+        
+        /* СТИЛІ НАВІГАЦІЇ */
+        .nav-link { margin-right: 15px; text-decoration: none; color: #d4edda; font-weight: bold; }
+        .nav-link:hover { color: #fff; }
+        
+        /* 2. БЛОКИ КОНТЕНТУ */
+        .content-wrapper { display: flex; flex-grow: 1; }
+        .sidebar { width: 25%; padding: 20px; background-color: #f0f0f0; border-right: 1px solid #ddd; }
+        .main-content { width: 75%; padding: 20px; }
+        
+        /* 3. ФУТЕР */
+        .footer { background-color: #333; color: white; text-align: center; padding: 10px; font-size: 0.9em; margin-top: auto; }
+
+        /* --- НОВІ КЛАСИ ДЛЯ СТИЛІЗАЦІЇ КОНТЕНТУ --- */
+        
+        /* КНОПКИ */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #FF9800; /* Помаранчевий для CTA */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+        .btn-primary { background-color: #03A9F4; } /* Синій для основних дій */
+        .btn:hover { background-color: #e68900; }
+
+        /* ЗАГОЛОВКИ */
+        .section-title { color: #4CAF50; border-bottom: 2px solid #ddd; padding-bottom: 5px; }
+
+        /* ТЕКСТ */
+        .highlight-text { font-weight: bold; color: #E91E63; } /* Виділення важливого тексту */
+        
+        /* СПИСКИ */
+        .list-unstyled { list-style: none; padding-left: 0; } /* Список без маркерів */
+
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        
+        <div class="header">
+            <h1>Притулок "Чотири Лапи" 🐾</h1>
+            
+            <div class="navigation">
+                <a href="index.html" class="nav-link">Головна</a> |
+                <a href="about.html" class="nav-link">Про нас</a> |
+                <a href="animals.html" class="nav-link">Наші тварини</a> |
+                <a href="adoption.html" class="nav-link">Усиновлення</a> |
+                <a href="help.html" class="nav-link">Як допомогти</a> |
+                <a href="contact.html" class="nav-link">Контакти</a>
+            </div>
+        </div>
+
+        <div class="content-wrapper">
+            
+            <div class="sidebar">
+                <h3 class="section-title">Меню Допомоги</h3>
+                
+                <ul class="list-unstyled">
+                    <li><a href="help.html">Фінансова допомога</a></li>
+                    <li><a href="volunteer.html">Стати волонтером</a></li>
+                    <li><a href="privacy.html">Політика конфіденційності</a></li>
+                </ul>
+                
+                <hr>
+                
+                <h3 class="section-title">🔥 Терміново!</h3>
+                <p>Нам потрібні <span class="highlight-text">ліки</span>. <a href="help.html" class="btn btn-primary">Допоможіть зараз!</a></p>
+            </div>
+
+            <div class="main-content">
+                <h2 class="section-title">👋 Ласкаво просимо до Притулку!</h2>
+                <p>Наше завдання — рятувати, реабілітувати та знаходити люблячі домівки для безпритульних тварин. Ви можете подарувати тепло і любов одному з них.</p>
+                
+                <h3 class="section-title">Останні новини</h3>
+                <p>Кішка Мурка знайшла свою родину! Це ще одна історія успіху завдяки вашій підтримці.</p>
+                
+                <a href="animals.html" class="btn">Переглянути тварин для усиновлення</a>
+            </div>
+            
+        </div>
+
+        <div class="footer">
+            <p>© 2024 Притулок "Чотири Лапи". Всі права захищені. 
+               <a href="contact.html" class="nav-link" style="color: #d4edda;">Контакти</a>
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>
